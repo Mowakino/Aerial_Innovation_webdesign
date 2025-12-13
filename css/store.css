@@ -1,0 +1,298 @@
+body{
+    font-family:'Exo 2',sans-serif;
+    background:var(--primary-dark);
+    color:var(--text-light);
+}
+.container{
+    max-width:1200px;
+    margin:0 auto;
+    padding:0 20px;
+}
+
+.hero{
+    padding-top:100px;
+    padding-bottom:20px;
+    background:linear-gradient(135deg,rgba(10,10,10,0.98),rgba(26,26,46,0.98));
+    border-bottom:1px solid rgba(0,212,255,0.04);
+}
+.hero-title{
+    font-family:'Orbitron',monospace;
+    font-size:2rem;
+    background:var(--gradient-primary);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+.ihero{
+    color:var(--text-gray);
+    max-width:720px;
+    font-size:.95rem;
+    margin-top:6px;
+}
+.store-layout{
+    display:grid;
+    grid-template-columns:1fr 380px;
+    gap:36px;
+    padding-top:30px;
+    padding-bottom:60px;
+}
+
+.product-panel{
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(0,212,255,0.05);
+    border-radius:18px;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+}
+
+#pDesc{
+    color:var(--text-gray);
+    font-size:.95rem;
+}
+.product-img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border-radius:12px;
+}
+.prod-tag{
+    display:inline-block;
+    background:var(--gradient-primary);
+    padding:6px 14px;
+    border-radius:999px;
+    font-family:'Orbitron',monospace;
+    font-size:0.85rem;
+    font-weight:700;
+    margin-top:6px;
+}
+.prod-title{
+    font-family:'Orbitron',monospace;
+    font-size:1.45rem;
+    font-weight:900;
+}
+.price{
+    font-family:'Orbitron',monospace;
+    font-size:1.4rem;
+    font-weight:800;
+    color:var(--primary-blue);
+}
+.specs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:8px;
+}
+.pill{
+    background:rgba(255,255,255,0.02);
+    padding:6px 10px;
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,0.02);
+    font-size:0.88rem;
+    color:var(--text-gray);
+}
+
+.side-panel{
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+}
+.box{
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(0,212,255,0.05);
+    padding:18px 20px;
+    border-radius:16px;
+}
+.box p{
+    color:var(--text-gray);
+    font-size:.9rem;
+    line-height:1.4;
+}
+.box-title{
+    font-family:'Orbitron',monospace;
+    font-size:1rem;
+    font-weight:700;
+    margin-bottom:12px;
+    background:var(--gradient-primary);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.chip-group{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+}
+.chip{
+    padding:8px 14px;
+    border-radius:999px;
+    cursor:pointer;
+    border:1px solid rgba(255,255,255,0.04);
+    background:rgba(255,255,255,0.02);
+    font-size:0.88rem;
+    font-weight:600;
+    color:var(--text-gray);
+    transition:0.18s;
+}
+.chip.active{
+    background:var(--gradient-primary);
+    color:var(--text-light);
+    box-shadow:var(--shadow-glow);
+}
+
+.platform{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:14px;
+}
+.plat-left{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+.plat-logo{
+    width:32px;
+    height:32px;
+    border-radius:6px;
+    object-fit:fill;
+    background:#111;
+}
+.plat-name{
+    font-size:0.9rem;
+    color:var(--text-light);
+    font-weight:600;
+}
+.plat-info{
+    font-size:0.78rem;
+    color:var(--text-gray);
+}
+.btn-buy{
+    padding:8px 14px;
+    border-radius:999px;
+    border:none;
+    background:var(--gradient-primary);
+    color:var(--text-light);
+    font-weight:700;
+    cursor:pointer;
+    box-shadow:var(--shadow-glow);
+    transition:0.18s;
+}
+.btn-buy:active{
+    transform:translateY(1px);
+}
+
+.modal-backdrop{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.6);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    opacity:0;
+    pointer-events:none;
+    transition:0.25s;
+    z-index:2000;
+}
+.modal-backdrop.open{
+    opacity:1;
+    pointer-events:auto;
+}
+.modal{
+    width:min(600px,95%);
+    background:#111526;
+    border-radius:14px;
+    border:1px solid rgba(0,212,255,0.08);
+    padding:24px;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+.modal1{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:6px;
+}
+.modal1 h3{
+    font-family:'Orbitron',monospace;
+    font-size:1rem;
+}
+.form input,
+.form select{
+    width:100%;
+    padding:10px 12px;
+    border-radius:10px;
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.08);
+    color:var(--text-light);
+    font-size:0.9rem;
+    margin-bottom:10px;
+    
+}
+.close-btn{
+    background:transparent;
+    border:none;
+    color:var(--text-gray);
+    cursor:pointer;
+    font-weight:700;
+}
+
+@media(max-width:768px){
+    .store-layout{
+        grid-template-columns:1fr;
+    }
+    .product-img{
+        height:300px;
+    }
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    .form {
+        gap: 15px;
+    }
+}
+
+@media(max-width:600px){
+    .container {
+        padding: 0 12px;
+    }
+    .hero {
+        padding-top: 80px;
+        padding-bottom: 30px;
+    }
+    .hero-title {
+        font-size: 1.4rem;
+    }
+    .store-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .product-panel {
+        padding: 15px;
+    }
+    .product-img {
+        height: 250px;
+        border-radius: 10px;
+    }
+    .prod-tag {
+        font-size: 0.75rem;
+    }
+    .prod-title {
+        font-size: 1.2rem;
+    }
+    .form {
+        gap: 12px;
+    }
+    .form input, .form select {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+    .btn-buy {
+        padding: 12px;
+        font-size: 0.9rem;
+    }
+    .modal {
+        width: min(98%, 350px);
+    }
+}

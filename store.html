@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store – JCI</title>
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/store.css">
+    <link rel="stylesheet" href="css/navbar.footer.css">
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">Purchase & Availability</h1>
+            <p class="ihero">
+                This page allows you to checkout through JCI Official channels or view the product availability from selected partner stores.
+            </p>
+        </div>
+    </section>
+
+    <main class="container store-layout">
+        <div class="product-panel">
+            <img id="pImg" class="product-img" src="" alt="">
+            <span id="pTag" class="prod-tag"></span>
+            <h2 id="pTitle" class="prod-title"></h2>
+            <div id="pDesc"></div>
+            <div class="price" id="pPrice"></div>
+            <div class="specs" id="pSpecs"></div>
+            <button class="btn-buy" id="checkoutBtn">Checkout via JCI</button>
+        </div>
+
+        <div class="side-panel">
+            <div class="box">
+                <div class="box-title">JCI Official App & E-Commerce</div>
+                <p>
+                    You can purchase through JCI Official App on Google Play and the App Store
+                    and via JCI Official Store on multiple e-commerce platforms.
+                </p>
+            </div>
+
+            <div class="box">
+                <div class="box-title">Purchase Options</div>
+                <div id="platformList"></div>
+            </div>
+        </div>
+    </main>
+
+    <div id="modalBackdrop" class="modal-backdrop">
+        <div class="modal">
+            <div class="modal1">
+                <h3>Checkout – JCI Official</h3>
+                <button class="close-btn" id="closeModal">✕</button>
+            </div>
+
+            <form class="form" id="form">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="text" placeholder="Shipping Address" required>
+                <select required>
+                    <option value="" disabled selected>Payment Method</option>
+                    <option>Credit Card</option>
+                    <option>Bank Transfer</option>
+                    <option>Cash on Delivery</option>
+                </select>
+                <button class="btn-buy" type="submit">Confirm Purchase</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="js/components.js"></script>
+    <script src="js/store.js"></script>
+</body>
+</html>

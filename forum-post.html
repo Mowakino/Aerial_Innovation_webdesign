@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forum Discussion - JCI</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/forum-post.css">
+    <link rel="stylesheet" href="css/navbar.footer.css">
+    <style></style>
+</head>
+<body>
+    <main class="container main">
+        <img id="img" class="post-img" src="">
+
+        <div class="post-title" id="title"></div>
+        
+        <div class="meta">
+            <span id="author"></span>
+            <span id="role" class="badge"></span>
+            <span id="time"></span>
+        </div>
+
+        <div id="desc" class="post-desc"></div>
+
+        <div class="actions">
+            <button id="likeBtn">
+                <svg width="16" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5c0-2.28 1.77-4.05 4.05-4.05c1.9 0 3.55 1.23 4.17 2.99h1.56c.62-1.76 2.27-2.99 4.17-2.99C20.23 4.45 22 6.22 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <span id="likes"></span>
+            </button>
+            <span id="views"></span> views
+        </div>
+
+        <a class="back-btn" href="forum.html">← Back to Forum</a>
+
+        <div class="replies">
+            <h3 >Replies</h3>
+
+            <div class="reply-box">
+                <textarea id="replyInput" placeholder="Write a reply..."></textarea>
+                <button id="replyBtn">Post Reply</button>
+            </div>
+
+            <div id="replyList"></div>
+        </div>
+    </main>
+
+    <script src="js/components.js"></script>
+    <script src="js/forum-post.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forum - JCI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/navbar.footer.css">
+    <link rel="stylesheet" href="css/forum.css">
+</head>
+<body>
+
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">Community Forum</h1>
+            <p class="ask">
+                Ask, share, and explore experiences with JCI products.
+            </p>
+            <div class="controls">
+                <input class="search" id="search" placeholder="Search posts...">
+                <div class="chip-group" id="filters">
+                    <div class="chip active" data-cat="all">All</div>
+                    <div class="chip" data-cat="general">General</div>
+                    <div class="chip" data-cat="cinema">Cinema</div>
+                    <div class="chip" data-cat="agriculture">Agriculture</div>
+                    <div class="chip" data-cat="inspection">Inspection</div>
+                    <div class="chip" data-cat="rescue">Rescue</div>
+                </div>
+                <select class="sort" id="sort">
+                    <option value="newest">Newest</option>
+                    <option value="popular">Popular</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <main class="container" id="spe">
+        <div class="grid" id="postGrid"></div>
+        <div class="load-marker" id="loadMarker"></div>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal-backdrop" id="modalBackdrop">
+        <div class="modal">
+            <img id="mImg" class="modal-img" src="">
+            <div class="modal-body">
+                <div id="1">
+                    <h3 id="mTitle"></h3>
+                    <button class="close-btn" id="closeModal">✕</button>
+                </div>
+                <p id="mDesc"></p>
+                <div id="mMeta" ></div>
+                <button class="btn" id="viewFull">View Full Discussion</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/components.js"></script>
+    <script src="js/forum.js"></script>
+</body>
+</html>

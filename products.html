@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products - JCI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/navbar.footer.css">
+</head>
+<body>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-inner">
+                <div>
+                    <h1 class="page-title">Products — Shop & Specifications</h1>
+                    <p class="page-desc">Browse JCI's top drones. Filter by category, search by name or feature, view prices, and open each product for full specs and images.</p>
+                    <div class="controls">
+                        <input id="search" class="search" placeholder="Search by name, feature, or tag" />
+                        <div class="filter-group" id="filters">
+                            <div class="chip active" data-cat="all">All</div>
+                            <div class="chip" data-cat="flagship">Flagship</div>
+                            <div class="chip" data-cat="professional">Professional</div>
+                            <div class="chip" data-cat="rescue">Search & Rescue</div>
+                            <div class="chip" data-cat="agriculture">Agriculture</div>
+                            <div class="chip" data-cat="inspection">Inspection</div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="count">
+                        Showing 
+                        <span id="count">5</span> 
+                        products
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="products-grid" id="productsList">
+            <!-- injected by JS -->
+        </div>
+    </main>
+
+
+    <div id="modalBackdrop" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal" role="document" id="productModal">
+            <div class="modal-media" id="modalMedia">
+                <img src="" alt="product image" id="modalImg" />
+            </div>
+            <div class="modal-body">
+                <div class="modal-in">
+                    <h3 id="modalTitle">Product Title</h3>
+                    <button class="close-btn" id="closeModal">Close ✕</button>
+                </div>
+                <div id="modalTag"></div>
+                <p id="modalDesc"></p>
+                <div class="mo">
+                    <div class="oda" id="modalPrice">$0</div>
+                    <div class="modalfli">• Flight time <span id="modalFlight">—</span></div>
+                </div>
+
+                <h4 class="key">Key Features</h4>
+                <ul class="modal-features" id="modalFeatures"></ul>
+
+                <div class="buyn">
+                    <button class="btn primary" id="modalBuy">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/components.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>

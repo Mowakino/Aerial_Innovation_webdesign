@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact Us - JCI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/navbar.footer.css">
+</head>
+<body>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Get in Touch</h1>
+                <p class="hero-subtitle">
+                    Have questions about JCI products or services? Our support team is here to help.
+                    Fill out the form below and we'll respond within 2 business days.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+
+    <main class="container main">
+        <div class="form-wrapper">
+            <!-- Contact Form -->
+            <form id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input id="name" name="name" type="text" placeholder="John Doe" />
+                    <div id="err-name" class="error" aria-live="polite"></div>
+                </div>
+
+                <div class="row">
+                    <div class="form-group-half">
+                        <label for="phone">Phone Number</label>
+                        <input id="phone" name="phone" type="text" placeholder="+1 (555) 123-4567" />
+                        <div id="err-phone" class="error"></div>
+                    </div>
+                    <div class="form-group-half">
+                        <label for="email">Email Address</label>
+                        <input id="email" name="email" type="text" placeholder="you@example.com" />
+                        <div id="err-email" class="error"></div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Inquiry Type</label>
+                    <select id="subject">
+                        <option value="">-- Select an inquiry type --</option>
+                        <option value="sales">Sales / Purchase</option>
+                        <option value="support">Technical Support</option>
+                        <option value="warranty">Warranty / Repair</option>
+                        <option value="partnership">Partnerships</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <div id="err-subject" class="error"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="Describe your issue or inquiry in detail..."></textarea>
+                    <div id="err-message" class="error"></div>
+                </div>
+
+                <div class="checkbox-wrapper">
+                    <input id="agree" type="checkbox" />
+                    <label for="agree" class="checkbox-label">I agree to JCI's Terms of Service and understand how my data will be handled according to our privacy policy.</label>
+                </div>
+                <div id="err-agree" class="error"></div>
+
+                <button class="submit" type="submit">Send Message</button>
+                <div id="formResult"></div>
+            </form>
+
+
+            <aside class="contact-info">
+                <div class="info-card">
+                    <div class="info-icon">📧</div>
+                    <div class="info-title">Email Support</div>
+                    <div class="info-content">
+                        <a href="mailto:support@jci.com">support@jci.com</a>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">📞</div>
+                    <div class="info-title">Phone Support</div>
+                    <div class="info-content">
+                        +1 (800) JCI-DRONES<br>
+                        Available 9am-6pm EST
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">🌐</div>
+                    <div class="info-title">Live Chat</div>
+                    <div class="info-content">
+                        Chat with our team<br>
+                        Available 24/7
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">🏢</div>
+                    <div class="info-title">Headquarters</div>
+                    <div class="info-content">
+                        Jakarta Pusat, Jakarta<br>
+                        Indonesia
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <script src="js/components.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
